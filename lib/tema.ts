@@ -11,6 +11,54 @@ export const TEMA_TYPE = [
 
 export const TEMA = [
   {
+    name: "Pink Lily",
+    image: require("@/assets/tema/basic/73.webp"),
+    type: "basic",
+    link: "https://invite.rangkaiweb.com/tema/pink-lily/",
+  },
+  {
+    name: "Envelope Sage",
+    image: require("@/assets/tema/basic/72.webp"),
+    type: "basic",
+    link: "https://invite.rangkaiweb.com/tema/envelope-sage/",
+  },
+  {
+    name: "Envelope Ivory",
+    image: require("@/assets/tema/basic/71.webp"),
+    type: "basic",
+    link: "https://invite.rangkaiweb.com/tema/envelope-ivory/",
+  },
+  {
+    name: "Envelope Plum",
+    image: require("@/assets/tema/basic/70.webp"),
+    type: "basic",
+    link: "https://invite.rangkaiweb.com/tema/envelope-plum/",
+  },
+  {
+    name: "Envelope Navy",
+    image: require("@/assets/tema/basic/69.webp"),
+    type: "basic",
+    link: "https://invite.rangkaiweb.com/tema/envelope-navy/",
+  },
+  {
+    name: "Envelope Mocha",
+    image: require("@/assets/tema/basic/68.webp"),
+    type: "basic",
+    link: "https://invite.rangkaiweb.com/tema/envelope-mocha/",
+  },
+  {
+    name: "Envelope Olive",
+    image: require("@/assets/tema/basic/67.webp"),
+    type: "basic",
+    link: "https://invite.rangkaiweb.com/tema/envelope-olive/",
+  },
+  {
+    name: "Envelope Burgundy",
+    image: require("@/assets/tema/basic/66.webp"),
+    type: "basic",
+    link: "https://invite.rangkaiweb.com/tema/envelope-burgundy/",
+  },
+  {
     name: "Adat Jawa",
     image: require("@/assets/tema/basic/1.webp"),
     type: "basic",
