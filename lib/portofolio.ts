@@ -17,6 +17,8 @@ import Promos from "@/assets/portofolio/promos.webp";
 import Sentraoto from "@/assets/portofolio/sentraoto.webp";
 import Bbystargo from "@/assets/portofolio/bbystargo.png";
 import Drplant from "@/assets/portofolio/drplant.png";
+import Pcg from "@/assets/portofolio/pcg.webp";
+import Apconsulting from "@/assets/portofolio/apconsulting.webp";
 
 export type PortfolioItem = {
   name: string;
@@ -29,6 +31,24 @@ export type PortfolioItem = {
 
 export const PORTOFOLIO: Record<"id" | "en", PortfolioItem[]> = {
   id: [
+    {
+      name: "PCG Mitra",
+      type: "Website Company Profile",
+      description:
+        "Website Company Profile dengan layanan pengelolaan pajak, pembukuan, dan urusan finansial lainnya",
+      image: Pcg,
+      tags: ["Company Profile", "Accounting", "Finance"],
+      link: "https://pcgmitra.co.id",
+    },
+    {
+      name: "AP Consulting",
+      type: "Website Company Profile",
+      description:
+        "Website Company Profile dengan dukungan perpajakan dan akuntansi profesional untuk bisnis dan perusahaan. AP Consulting menyediakan layanan konsultasi pajak, pembukuan, dan manajemen keuangan untuk membantu bisnis mengelola aspek keuangan mereka dengan lebih efisien.",
+      image: Apconsulting,
+      tags: ["Company Profile", "Accounting", "Finance"],
+      link: "https://apconsulting.id/",
+    },
     {
       name: "BbystarGo",
       type: "Website Toko Online",
