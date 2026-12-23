@@ -14,6 +14,7 @@ import Testimoni from "@/components/site/Testimoni"
 import { FAQ } from "@/components/site/Faq"
 import Contact from "@/components/site/Contact"
 import Footer from "@/components/site/Footer"
+import ScrollToTop from "@/components/site/ScrollToTop"
 
 export default function RangkaiWebPortfolio() {
   return (
@@ -65,6 +66,8 @@ export default function RangkaiWebPortfolio() {
 
       {/* Footer */}
       <Footer />
+
+      <ScrollToTop />
     </div>
   )
 }

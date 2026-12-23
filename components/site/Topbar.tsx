@@ -110,7 +110,7 @@ export function Topbar({ instagram, tiktok }: { instagram: string, tiktok: strin
                     ? 'text-orange-600 dark:text-orange-400 font-bold bg-orange-100 dark:bg-orange-900/30'
                     : 'text-gray-500 dark:text-gray-400 hover:text-orange-600 dark:hover:text-orange-400 font-medium'
                 }`}
-                aria-label="Bahasa Indonesia"
+                aria-label="ID - Bahasa Indonesia"
               >
                 ID
               </button>
@@ -122,7 +122,7 @@ export function Topbar({ instagram, tiktok }: { instagram: string, tiktok: strin
                     ? 'text-orange-600 dark:text-orange-400 font-bold bg-orange-100 dark:bg-orange-900/30'
                     : 'text-gray-500 dark:text-gray-400 hover:text-orange-600 dark:hover:text-orange-400 font-medium'
                 }`}
-                aria-label="English"
+                aria-label="EN - English"
               >
                 EN
               </button>

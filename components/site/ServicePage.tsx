@@ -8,6 +8,7 @@ import Portfolio from "@/components/site/Portfolio"
 import { FAQ } from "@/components/site/Faq"
 import Contact from "@/components/site/Contact"
 import Footer from "@/components/site/Footer"
+import ScrollToTop from "@/components/site/ScrollToTop"
 
 const SECTIONS = {
   website: <><Services /><Portfolio /><FAQ /></>,
@@ -36,6 +37,7 @@ export default function ServicePage({
         <Contact />
       </main>
       <Footer />
+      <ScrollToTop />
     </div>
   )
 }

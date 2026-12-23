@@ -1,9 +1,12 @@
 import type { Metadata } from 'next'
+import { Poppins } from 'next/font/google'
 import './globals.css'
 import StructuredData from '@/components/structured-data'
 import GoogleAnalytics from '@/components/google-analytics'
 import { ThemeProvider } from '@/components/theme-provider'
 import { LanguageProvider } from '@/components/language-provider'
+
+const poppins = Poppins({ subsets: ['latin'], weight: ['400', '500', '600', '700'], display: 'swap' })
 
 export const metadata: Metadata = {
   title: {
@@ -121,13 +124,10 @@ export default function RootLayout({
         <link rel="icon" href="/favicon.ico" type="image/x-icon" />
         <link rel="shortcut icon" href="/favicon.ico" />
         <link rel="apple-touch-icon" href="/favicon.ico" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
         <StructuredData />
         <GoogleAnalytics />
       </head>
-      <body className="font-sans" style={{ fontFamily: 'Poppins' }}>
+      <body className={`font-sans ${poppins.className}`}>
         <LanguageProvider>
           <ThemeProvider storageKey="rangkai-web-theme">
             {children}

@@ -85,10 +85,6 @@
   }
 }
 
-body {
-  font-family: 'Poppins';
-}
-
 @layer utilities {
   .text-balance {
     text-wrap: balance;

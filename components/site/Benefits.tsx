@@ -75,15 +75,18 @@ export function Benefits() {
           </Carousel>
 
           {/* Slide Indicators */}
-          <div className="flex justify-center space-x-2">
+          <div className="flex justify-center">
             {Array.from({ length: count }).map((_, index) => (
               <button
                 key={index}
-                className={`w-2 h-2 rounded-full transition-all duration-300 ${
-                  index === current - 1 ? "bg-orange-500 dark:bg-orange-400 w-8" : "bg-gray-300 dark:bg-gray-600"
-                }`}
+                type="button"
+                aria-label={`Slide ${index + 1}`}
+                aria-current={index === current - 1 ? "true" : undefined}
+                className="p-2"
                 onClick={() => api?.scrollTo(index)}
-              />
+              >
+                <span className={`block h-2 rounded-full transition-all duration-300 ${index === current - 1 ? "bg-orange-500 dark:bg-orange-400 w-8" : "w-2 bg-gray-300 dark:bg-gray-600"}`} />
+              </button>
             ))}
           </div>
         </div>
