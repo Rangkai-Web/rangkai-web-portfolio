@@ -33,11 +33,10 @@ const Footer = () => {
           <div>
             <h4 className="font-medium text-gray-100 dark:text-gray-200 mb-4">{t('footer.services')}</h4>
             <ul className="space-y-2 text-gray-400 dark:text-gray-500">
-              <li>Landing Page</li>
-              <li>Company Profile</li>
-              <li>Online Shop</li>
-              <li>Website Custom</li>
-              <li>Website Custom + Integrasi AI</li>
+              <li><a href="/jasa-pembuatan-website" className="hover:text-orange-500 dark:hover:text-orange-400 transition-colors">Jasa Pembuatan Website</a></li>
+              <li><a href="/undangan-digital" className="hover:text-orange-500 dark:hover:text-orange-400 transition-colors">Undangan Digital</a></li>
+              <li><a href="/tema-undangan" className="hover:text-orange-500 dark:hover:text-orange-400 transition-colors">Tema Undangan</a></li>
+              <li><a href="/jasa-desain-logo" className="hover:text-orange-500 dark:hover:text-orange-400 transition-colors">Jasa Desain Logo</a></li>
             </ul>
           </div>
 

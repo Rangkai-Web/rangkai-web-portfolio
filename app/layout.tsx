@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     default: 'Rangkai Web - Jasa Pembuatan Website Profesional & Terjangkau',
     template: '%s | Rangkai Web'
   },
-  description: 'Jasa pembuatan website profesional, landing page, company profile, toko online, dan website custom dengan harga terjangkau. Bantu bisnis Anda tampil online dan kredibel bersama Rangkai Web. Mulai dari Rp1.000.000.',
+  description: 'Rangkai Web: jasa pembuatan website profesional (landing page, company profile, toko online), undangan digital, dan desain logo. Harga terjangkau, mulai Rp1.000.000.',
   keywords: [
     'jasa pembuatan website',
     'pembuatan website murah',
@@ -76,9 +76,9 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
-  verification: {
-    google: process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION || 'your-google-verification-code',
-  },
+  ...(process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION && {
+    verification: { google: process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION },
+  }),
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },

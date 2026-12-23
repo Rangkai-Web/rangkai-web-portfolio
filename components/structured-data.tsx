@@ -82,16 +82,12 @@ export default function StructuredData() {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "Rangkai Web",
+    "alternateName": ["RangkaiWeb", "rangkaiweb.com"],
     "url": "https://rangkaiweb.com",
     "description": "Jasa pembuatan website profesional dengan harga terjangkau",
     "publisher": {
       "@type": "Organization",
       "name": "Rangkai Web"
-    },
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "https://rangkaiweb.com/?q={search_term_string}",
-      "query-input": "required name=search_term_string"
     }
   }
 
@@ -99,7 +95,7 @@ export default function StructuredData() {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "Rangkai Web",
-    "description": "Jasa pembuatan website profesional untuk bisnis di Indonesia",
+    "description": "Jasa pembuatan website, undangan digital, dan desain logo untuk bisnis di Indonesia",
     "url": "https://rangkaiweb.com",
     "telephone": "+62882005225421",
     "email": "info@rangkaiweb.com",
@@ -136,6 +132,22 @@ export default function StructuredData() {
           "itemOffered": {
             "@type": "Service",
             "name": "Online Shop"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Undangan Digital",
+            "url": "https://rangkaiweb.com/undangan-digital"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Jasa Desain Logo",
+            "url": "https://rangkaiweb.com/jasa-desain-logo"
           }
         }
       ]

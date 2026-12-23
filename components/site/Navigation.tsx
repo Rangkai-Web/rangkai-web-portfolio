@@ -178,31 +178,22 @@ const Navigation = () => {
               </DropdownMenuTrigger>
               <DropdownMenuContent align="start" className="w-56 bg-gradient-to-br from-orange-50 to-white dark:from-gray-800 dark:to-gray-900 border-0 dark:border-gray-700 shadow-2xl">
                 <DropdownMenuItem
-                  onClick={() => {
-                    scrollToSection("services")
-                    setIsServicesDropdownOpen(false)
-                  }}
+                  asChild
                   className="cursor-pointer hover:bg-orange-500 dark:hover:bg-orange-600 hover:text-white rounded-md"
                 >
-                  {t("nav.webDev")}
+                  <a href="/jasa-pembuatan-website">{t("nav.webDev")}</a>
                 </DropdownMenuItem>
                 <DropdownMenuItem
-                  onClick={() => {
-                    scrollToSection("digital-invitation")
-                    setIsServicesDropdownOpen(false)
-                  }}
+                  asChild
                   className="cursor-pointer hover:bg-orange-500 dark:hover:bg-orange-600 hover:text-white rounded-md"
                 >
-                  {t("nav.digitalInvitation")}
+                  <a href="/undangan-digital">{t("nav.digitalInvitation")}</a>
                 </DropdownMenuItem>
                 <DropdownMenuItem
-                  onClick={() => {
-                    scrollToSection("logo-design")
-                    setIsServicesDropdownOpen(false)
-                  }}
+                  asChild
                   className="cursor-pointer hover:bg-orange-500 dark:hover:bg-orange-600 hover:text-white rounded-md"
                 >
-                  {t("nav.logoDesign")}
+                  <a href="/jasa-desain-logo">{t("nav.logoDesign")}</a>
                 </DropdownMenuItem>
               </DropdownMenuContent>
             </DropdownMenu>
@@ -277,31 +268,19 @@ const Navigation = () => {
               {isMobileServicesOpen && (
                 <div className="bg-orange-50/50 dark:bg-orange-900/10">
                   <a
-                    href="/#services"
-                    onClick={(e) => {
-                      e.preventDefault()
-                      scrollToSection("services")
-                    }}
+                    href="/jasa-pembuatan-website"
                     className="block w-full text-left py-2 px-8 text-gray-600 dark:text-gray-300 hover:text-orange-600 dark:hover:text-orange-400 hover:bg-orange-100 dark:hover:bg-orange-900/30 cursor-pointer transition-colors"
                   >
                     {t("nav.webDev")}
                   </a>
                   <a
-                    href="/#digital-invitation"
-                    onClick={(e) => {
-                      e.preventDefault()
-                      scrollToSection("digital-invitation")
-                    }}
+                    href="/undangan-digital"
                     className="block w-full text-left py-2 px-8 text-gray-600 dark:text-gray-300 hover:text-orange-600 dark:hover:text-orange-400 hover:bg-orange-100 dark:hover:bg-orange-900/30 cursor-pointer transition-colors"
                   >
                     {t("nav.digitalInvitation")}
                   </a>
                   <a
-                    href="/#logo-design"
-                    onClick={(e) => {
-                      e.preventDefault()
-                      scrollToSection("logo-design")
-                    }}
+                    href="/jasa-desain-logo"
                     className="block w-full text-left py-2 px-8 text-gray-600 dark:text-gray-300 hover:text-orange-600 dark:hover:text-orange-400 hover:bg-orange-100 dark:hover:bg-orange-900/30 cursor-pointer transition-colors"
                   >
                     {t("nav.logoDesign")}

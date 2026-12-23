@@ -23,6 +23,7 @@ export const metadata: Metadata = {
     "rental mobil dengan driver",
     "sewa mobil lepas kunci",
   ],
+  alternates: { canonical: "/portfolio/rental-mobil" },
   openGraph: {
     title: "Rental Mobil - Sewa Mobil Nyaman & Terpercaya",
     description:
