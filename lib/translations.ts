@@ -89,6 +89,7 @@ export const translations = {
       title: "Karya Terbaik Kami",
       subtitle:
         "Lihat beberapa project website yang telah kami kerjakan untuk berbagai jenis bisnis",
+      loadMore: "Lihat lebih banyak",
     },
     testimonials: {
       badge: "Testimoni",
@@ -235,6 +236,7 @@ export const translations = {
       title: "Our Best Works",
       subtitle:
         "See some of the website projects we have completed for various types of businesses",
+      loadMore: "Show more",
     },
     testimonials: {
       badge: "Testimonials",
